@@ -1,0 +1,6 @@
+{
+  "name": "DriveCode",
+  "description": "Read, edit, live-preview, and save HTML & CSS files directly from your pinned Google Drive or device Drive folder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DriveCode</string>
+    <string name="google_oauth_client_id">657831408751-6s7i6j5ds7qqhbeigi1oic49i17md48n.apps.googleusercontent.com</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_drives">Pin Drive</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_save_to_drive">Save to Drive</string>
+    <string name="action_import_file">Import HTML/CSS</string>
+    <string name="action_new_file">New File</string>
+    <string name="action_pin_drive">Fix / Pin Drive</string>
+    <string name="hero_banner_desc">DriveCode workspace connecting HTML and CSS files to your pinned Drive</string>
+</resources>
